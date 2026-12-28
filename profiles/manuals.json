@@ -2,6 +2,15 @@
  "CT-S651": [
   "https://www.citizen-systems.com/resource/support/POS/CT-S651/Official_Docs/CT-S651II_Manual_ENG.pdf"
  ],
+ "NBTP-5880": [
+  "https://netbye.com/products/nbtp-5880-58mm-high-speed-pos-thermal-receipt-printer"
+ ],
+ "NBTP-8040": [
+  "https://netbye.com/products/nbtp-8040-80mm-blue-tooth-usb-serial-lan-with-thermal-paper"
+ ],
+ "NBTP-8080": [
+  "https://netbye.com/products/nbtp-8080-80mm-usb-lan-thermal-receipt-printer-with-automatic-cutter"
+ ],
  "P822D": [
   "http://www.pbmpos.com/goods/911283"
  ],
@@ -90,6 +99,10 @@
  ],
  "TUP500": [
   "http://www.starasia.com/ProductDetail.asp?ID=138"
+ ],
+ "XP-Q80K": [
+  "https://crates.io/crates/escpos).",
+  "https://tissoura.ai)."
  ],
  "ZJ-5870": [
   "http://www.cnfujun.com/en/init.php/product/index?id=23"

@@ -1,12 +1,12 @@
 {
   "printer-db": {
     "repository": "receipt-print-hq/escpos-printer-db",
-    "ref": "v26.07.27",
-    "commit": "c01b8dbcff1b464d05fb6ea22bb3586684705bd3",
+    "ref": "v26.12.22",
+    "commit": "8e62eaea3fd939ac424fa8d1e62ec44c600d750b",
     "files": {
       "profiles/LICENSE.md": "fd3a263fe19ed8faa9068b43abaebafc02c77897b0c6fc09abc04bb592e5f16e",
-      "profiles/manuals.json": "3ec01ea65dd582fab2e577dc561f6879594d46d5c39308ca277006d4856675d6",
-      "profiles/profiles.json": "ee5fc9ed354aee475ba287669d729d46bf89e3f448636b5ff7e90f462f8d1fb3"
+      "profiles/manuals.json": "1c912e613797ce6838caa329f19f497e39bcd23ee2a24f71795f89b8e077c0c2",
+      "profiles/profiles.json": "e4d113170e088fbb4657cee65c54cee3225beb1d8242a3b236413c5eeb8a22da"
     }
   },
   "escpos-php": {

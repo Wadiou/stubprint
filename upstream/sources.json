@@ -2,7 +2,7 @@
   "sources": {
     "printer-db": {
       "repository": "receipt-print-hq/escpos-printer-db",
-      "ref": "v26.07.27",
+      "ref": "v26.12.22",
       "files": {
         "profiles/LICENSE.md": "LICENSE.md",
         "profiles/profiles.json": {
